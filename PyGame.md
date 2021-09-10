@@ -1,1 +1,1 @@
-s
+pygame study log by JworksLAB
