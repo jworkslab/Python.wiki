@@ -1,4 +1,4 @@
-# Python
+# Python Class
 ### 파이썬 입문 1주차
 
 * What is Coding?
