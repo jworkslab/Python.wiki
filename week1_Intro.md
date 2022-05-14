@@ -8,8 +8,4 @@
 * Github Sing-up
 * How to use Github
 
-`
-
-print("Hello, World!")
-
-`
+`print("Hello, World!")`
