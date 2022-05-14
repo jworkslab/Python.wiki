@@ -8,11 +8,11 @@
 * Github Sing-up
 * How to use Github
 
-## My first Code
+### My first Code
 `print("Hello, World!")`
 
-## input()
-`
+### input()
+```
 text = input("What is your name? ")
 print(text)
-`
+```
