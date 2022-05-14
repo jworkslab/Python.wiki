@@ -12,7 +12,7 @@
 `print("Hello, World!")`
 
 ### input()
-```
+``
 text = input("What is your name? ")
 print(text)
-```
+``
