@@ -7,3 +7,7 @@
 * Install IDE (VSCode)
 * Github Sing-up
 * How to use Github
+
+`
+print("Hello, World!")
+`
